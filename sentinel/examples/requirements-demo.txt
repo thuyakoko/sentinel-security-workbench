@@ -1,0 +1,2 @@
+# Educational dependency inventory only. Do not install these old versions.
+Flask==0.12.0
