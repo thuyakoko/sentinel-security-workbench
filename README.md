@@ -4,6 +4,12 @@ A local Python security assessment app for inspecting authorized websites, revie
 
 **Status:** educational prototype. Results are observations and review points, not proof that a website is secure or exploitable. This is not an independently audited commercial product.
 
+## UI preview
+
+![Sentinel dashboard showing the website URL form, local testing option and navigation](docs/images/sentinel-ui.jpg)
+
+The browser interface brings together **Overview** for website assessments, **Code & dependencies** for source review, and **Threat reputation** for optional provider lookups. Enter a URL, choose your scan scope, and review findings with evidence and prevention guidance.
+
 ## Quick start
 
 Requires Python 3.11 or newer. Node.js is optional and used only for JavaScript syntax checks.
